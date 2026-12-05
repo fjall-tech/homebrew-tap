@@ -1,8 +1,8 @@
 class Fjall < Formula
   desc "Cloud infrastructure CLI for AWS — deploy, manage, and monitor"
   homepage "https://fjall.io"
-  url "https://registry.npmjs.org/fjall/-/fjall-39.2.6.tgz"
-  sha256 "d1a457c227e230ee70678987c9c449f7372f95db06a5ce633f1b9a2e029bcd26"
+  url "https://registry.npmjs.org/fjall/-/fjall-39.3.0.tgz"
+  sha256 "d2da2049836dbfb0d6a97c3c909b8dc155b47afefb4044ac7fb0be3943d54ea1"
   license "MIT"
 
   depends_on "node"
