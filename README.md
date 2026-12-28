@@ -1,17 +1,17 @@
 # Fjall Homebrew Tap
 
-Homebrew formulae for [Fjall](https://fjall.dev) CLI tools.
+Homebrew formulae for [Fjall](https://fjall.io) CLI tools.
 
 ## Installation
 
 ```sh
-brew install fjall/tap/fjall
+brew install fjall-tech/tap/fjall
 ```
 
 Or tap first, then install:
 
 ```sh
-brew tap fjall/tap
+brew tap fjall-tech/tap
 brew install fjall
 ```
 
@@ -30,7 +30,7 @@ brew uninstall fjall
 ## Alternative: npm
 
 ```sh
-npm install -g @fjall/cli
+npm install -g fjall
 ```
 
 ## Licence
